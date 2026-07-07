@@ -1,9 +1,0 @@
-{
-  "name": "xyphos-7",
-  "version": "1.0.0",
-  "description": "Multiplayer alien voxel sandbox on planet Xyphos-7 — zero dependencies",
-  "type": "module",
-  "scripts": {
-    "start": "node server/index.js"
-  }
-}
