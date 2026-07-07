@@ -1,0 +1,12 @@
+{
+  "appId": "com.erick.xyphos7",
+  "appName": "XYPHOS-7",
+  "webDir": "client",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#070312"
+  },
+  "server": {
+    "url": "https://xyphos-7.onrender.com"
+  }
+}
